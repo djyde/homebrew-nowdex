@@ -1,6 +1,6 @@
 cask "nowdex" do
-  version "1.5.2,260"
-  sha256 "12334ccf81df0591500f04322ab6e656e87aa5dccffe861dce9c29bd7240ea04"
+  version "1.5.5,263"
+  sha256 "aa15d1c0b0ebf1526259511571d9dbb68e747a23c5aa2d387e3bda556d2fc7dc"
 
   url "https://updates.nowdex.app/macos/Nowdex-#{version.csv.first}-#{version.csv.second}.zip"
   name "Nowdex"
